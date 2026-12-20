@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ONYX — магазин современной женской одежды. Откройте для себя новую коллекцию.">
+    <meta property="og:title" content="ONYX — магазин одежды">
+    <meta property="og:description" content="Современная одежда и новые коллекции ONYX.">
+
+    <title>ONYX — магазин одежды</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="icon" href="assets/images/logo/logo.webp">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+<header class="header">
+    <div class="container header__inner">
+
+        <!-- Логотип -->
+        <a href="#" class="logo">ONYX</a>
+
+        <!-- Навигация -->
+        <nav class="navigation">
+            <ul class="navigation__list">
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#catalog">Каталог</a></li>
+                <li><a href="#bestsellers">Бестселлеры</a></li>
+                <li><a href="#order">Оформить заказ</a></li>
+            </ul>
+        </nav>
+
+        <!-- Иконки -->
+        <div class="header__actions">
+
+            <!-- Избранное -->
+            <button type="button" class="favorites-button" aria-label="Избранное">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     width="24" height="24" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round"
+                     stroke-linejoin="round">
+                    <path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/>
+                </svg>
+            </button>
+
+            <!-- Корзина -->
+            <button type="button" class="cart-button" aria-label="Корзина">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     width="24" height="24" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round"
+                     stroke-linejoin="round">
+                    <path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"/>
+                    <path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"/>
+                    <circle cx="18" cy="20" r="2"/>
+                    <circle cx="8" cy="20" r="2"/>
+                </svg>
+            </button>
+
+            <!-- Профиль -->
+            <button type="button" class="profile-button" aria-label="Профиль">
+                <svg xmlns="http://www.w3.org/2000/svg"
+                     width="24" height="24" viewBox="0 0 24 24"
+                     fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round"
+                     stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="5"/>
+                    <path d="M20 21a8 8 0 0 0-16 0"/>
+                </svg>
+            </button>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Главный баннер -->
+    <section class="hero">
+        <div class="hero__inner">
+
+            <img
+                src="assets/images/banner/banner.webp"
+                alt="Новая коллекция одежды ONYX"
+                class="hero__image"
+                loading="lazy"
+            >
+            <span class="hero__year">2026</span>
+            <span class="hero__season">autumn</span>
+
+            <div class="hero__content">
+                <h1>NEW COLLECTION</h1>
+                <p>woman+man</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- О магазине -->
+    <section class="about" id="about">
+        <div class="container">
+
+            <h2>О НАС</h2>
+
+            <div class="about__inner">
+
+                <div class="about__images">
+                    <img
+                        src="assets/images/about/about.webp"
+                        alt="Коллекция ONYX"
+                        class="about__image"
+                        loading="lazy"
+                    >
+
+                    <img
+                        src="assets/images/about/about2.webp"
+                        alt="Стиль ONYX"
+                        class="about__image"
+                        loading="lazy"
+                    >
+                </div>
+
+                <div class="about__text">
+                    <h3>Стиль в каждой детали</h3>
+
+                    <p>
+                        ONYX — пространство современной моды,
+                        где лаконичность встречается 
+                        с индивидуальностью.
+                        Мы создаём коллекции для тех, кто ценит
+                        комфорт, качество и собственный стиль.
+                    </p>
+                </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Бестселлеры -->
+        <section class="bestsellers" id="bestsellers">
+            <div class="container">
+
+                <h2>БЕСТСЕЛЛЕРЫ</h2>
+
+                <div class="products" id="products">
+
+                    <article class="product-card">
+                        <img src="assets/images/products/image1.webp"
+                            alt="Футболка"
+                            loading="lazy">
+
+                        <div class="product-card__info">
+                            <h3>Футболка</h3>
+                            <p>2500 ₽</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <img src="assets/images/products/image2.webp"
+                            alt="Джинсы"
+                            loading="lazy">
+
+                        <div class="product-card__info">
+                            <h3>Джинсы</h3>
+                            <p>5900 ₽</p>
+                        </div>
+                    </article>
+
+                </div>
+
+                <button id="show-more" type="button">
+                    Смотреть ещё
+                </button>
+
+            </div>
+        </section>
+
+
+        <!-- Каталог -->
+        <section class="catalog" id="catalog">
+            <div class="container">
+                <h2>КАТАЛОГ</h2>
+                <div class="catalog__controls">
+                    <div class="catalog__controls">
+                        <label for="search">Поиск товаров</label>
+                        <input type="search" id="search" placeholder="Введите название товара">
+
+                        <select id="sort">
+                            <option value="default">По умолчанию</option>
+                            <option value="ascending">Сначала дешевле</option>
+                            <option value="descending">Сначала дороже</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="catalog__products" id="catalog-products">
+                    <!-- Товары будут добавляться через JavaScript -->
+                </div>
+            </div>
+        </section>
+        <!-- Таблица товаров -->
+        <section class="product-table">
+            <div class="container">
+                <h2>ИНФОРМАЦИЯ О ТОВАРАХ</h2>
+                <div class="table-wrapper">
+                    <table id="products-table">
+                        <thead>
+                            <tr>
+                                <th>Название</th>
+                                <th>Категория</th>
+                                <th>Цена</th>
+                                <th>Размеры</th>
+                                <th>Наличие</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td rowspan="2">Базовая футболка</td>
+                                <td>Одежда</td>
+                                <td>2 500 ₽</td>
+                                <td>S, M</td>
+                                <td>В наличии</td>
+                            </tr>
+
+                            <tr>
+                                <td>Одежда</td>
+                                <td>2 500 ₽</td>
+                                <td>L, XL</td>
+                                <td>В наличии</td>
+                            </tr>
+
+                            <tr>
+                                <td>Классические брюки</td>
+                                <td>Одежда</td>
+                                <td>5 900 ₽</td>
+                                <td>S, M, L</td>
+                                <td>В наличии</td>
+                            </tr>
+
+                            <tr>
+                                <td>Пиджак</td>
+                                <td>Одежда</td>
+                                <td>8 500 ₽</td>
+                                <td>M, L</td>
+                                <td>Нет в наличии</td>
+                            </tr>
+
+                            <tr>
+                                <td>Платье</td>
+                                <td>Одежда</td>
+                                <td>6 700 ₽</td>
+                                <td>S, M, L</td>
+                                <td>В наличии</td>
+                            </tr>
+
+                            <tr>
+                                <td>Сумка</td>
+                                <td>Аксессуары</td>
+                                <td>4 200 ₽</td>
+                                <td>One size</td>
+                                <td>В наличии</td>
+                            </tr>
+
+                            <tr>
+                                <td>Кроссовки</td>
+                                <td>Обувь</td>
+                                <td>7 300 ₽</td>
+                                <td>36–40</td>
+                                <td>В наличии</td>
+                            </tr>
+
+                            <tr>
+                                <td>Худи</td>
+                                <td>Одежда</td>
+                                <td>5 500 ₽</td>
+                                <td>S, M, L, XL</td>
+                                <td>В наличии</td>
+                            </tr>
+                            <tr>
+                                <td>Куртка</td>
+                                <td>Одежда</td>
+                                <td>8900 ₽</td>
+                                <td>M, L, XL</td>
+                                <td>В наличии</td>
+                            </tr>
+
+                            <tr>
+                                <td colspan="2">Количество товаров в таблице</td>
+                                <td colspan="3">8 позиций</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Оформление заказа -->
+        <section class="order" id="order">
+            <div class="container">
+
+                <h2>ОФОРМЛЕНИЕ ЗАКАЗА</h2>
+
+                <form id="order-form">
+
+                    <div class="form-group">
+                        <label for="name">Имя</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Ваше имя"
+                            minlength="2"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@mail.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Телефон</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="+7 (___) ___-__-__"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="delivery">Способ доставки</label>
+                        <select id="delivery" name="delivery" required>
+                            <option value="">Выберите способ доставки</option>
+                            <option value="courier">Курьер</option>
+                            <option value="pickup">Самовывоз</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Адрес доставки</label>
+                        <input
+                            type="text"
+                            id="address"
+                            name="address"
+                            placeholder="Введите адрес"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comment">Комментарий к заказу</label>
+                        <textarea
+                            id="comment"
+                            name="comment"
+                            placeholder="Дополнительная информация"
+                        ></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">Количество товаров</label>
+                        <input
+                            type="number"
+                            id="quantity"
+                            name="quantity"
+                            min="1"
+                            max="10"
+                            value="1"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="radio" name="payment" value="card" checked>
+                            Оплата картой
+                        </label>
+
+                        <label>
+                            <input type="radio" name="payment" value="cash">
+                            Оплата при получении
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="agreement" required>
+                            Согласен(-на) на обработку персональных данных
+                        </label>
+                    </div>
+                    <button type="submit" class="button">
+                        Оформить заказ
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+
+            <div class="footer__inner">
+
+                <!-- Ссылки слева -->
+                <nav class="footer__navigation">
+                    <a href="#catalog">Каталог</a>
+                    <a href="#bestsellers">Коллекции</a>
+                    <a href="#about">О бренде</a>
+                    <a href="#order">Контакты</a>
+                </nav>
+
+                <div class="footer__brand">
+                    <a href="#" class="footer__logo">
+                        <img src="assets/images/logo/logo.webp" alt="ONYX">
+                    </a>
+                </div>
+
+                <!-- Социальные сети справа -->
+                <div class="footer__socials">
+                    <a href="#" target="_blank">Instagram</a>
+                    <a href="#" target="_blank">Pinterest</a>
+                    <a href="#" target="_blank">Telegram</a>
+                </div>
+
+            </div>
+
+            <div class="footer__bottom">
+                <p>© 2026 ONYX. Все права защищены.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+</body>
+</html>
